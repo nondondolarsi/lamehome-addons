@@ -12,3 +12,9 @@ assistant that can set things up for you: in the Lame Home app or the sidebar.
 ## Your data
 Everything stays in this add-on on your Home Assistant (part of your backups). The assistant sends what it
 needs for an answer to the language model you configured.
+
+## Remote access (pilot)
+Enter your invite code under Configuration. Lame Home then creates your address (`https://<id>.lamehome.app`, shown
+in the add-on log) and keeps it connected. Sign in there with your normal Home Assistant account. Turn
+"Remote access" off to stop it. If Home Assistant allows login without a password from trusted networks, remote
+access stays off for safety.

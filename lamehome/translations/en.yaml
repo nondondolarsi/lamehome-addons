@@ -8,3 +8,12 @@ configuration:
   daily_budget_usd:
     name: Daily budget (USD)
     description: The assistant stops for the day once this much was spent.
+  remote_access:
+    name: Remote access
+    description: Reach your home from anywhere at https://<your id>.lamehome.app, without port forwarding. Runs through Cloudflare, HA's own login protects it. Also tells your phone when your home goes offline.
+  invite_code:
+    name: Invite code
+    description: Lame Home is in a closed pilot; remote access needs an invite code.
+  cloud_url:
+    name: Cloud address (advanced)
+    description: Leave empty.
