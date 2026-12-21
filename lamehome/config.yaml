@@ -1,0 +1,40 @@
+# Lame Home add-on: the hapilot backend + ha-mcp, running inside the customer's Home Assistant.
+name: Lame Home
+version: "0.2.0"
+slug: lamehome
+description: Your home looks after itself. Checks, updates, an assistant and the Lame Home app.
+url: https://github.com/nondondolarsi/hapilot
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+init: true
+# Talks to HA Core through the Supervisor (ha-mcp) and checks app logins against HA itself.
+homeassistant_api: true
+hassio_api: true
+hassio_role: manager
+# Installs its HA integration (sidebar app + /api/hapilot) into the config folder.
+map:
+  - homeassistant_config:rw
+  # Its own config folder (/config here, addon_configs/<slug> outside): drop hapilot-import.db there to
+  # take over an existing database (moving from the server backend).
+  - addon_config:rw
+  # Handover copy of the database on stop (/share/lamehome), for a reinstall or a new slug.
+  - share:rw
+# No ports to the outside: HA reaches it inside the add-on network as local-lamehome:8787.
+# Reports itself to HA's integration (Supervisor discovery): "Lame Home discovered" → Configure.
+discovery:
+  - hapilot
+watchdog: tcp://[HOST]:[PORT:8787]
+options:
+  openrouter_api_key: ""
+  llm_model: anthropic/claude-sonnet-5.5
+  daily_budget_usd: 5
+schema:
+  openrouter_api_key: password?
+  llm_model: str
+  daily_budget_usd: float(0.5,100)
+
+# Prebuilt images (built by the private source repo, see its add-on images workflow).
+image: "ghcr.io/nondondolarsi/lamehome-addon-{arch}"

@@ -1,0 +1,10 @@
+configuration:
+  openrouter_api_key:
+    name: OpenRouter API key
+    description: Until the Lame Home cloud exists, the assistant uses this key. Without it, checks and updates still run.
+  llm_model:
+    name: Model
+    description: OpenRouter model id for the assistant.
+  daily_budget_usd:
+    name: Daily budget (USD)
+    description: The assistant stops for the day once this much was spent.
