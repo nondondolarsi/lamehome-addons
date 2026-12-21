@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+- Your own home screen: below the overview, put what you want to see (rooms, single devices, temperatures,
+  doors, heating with − / +, scenes, people, graphs). Tap "Edit" to drag, resize, remove and add.
+- Or just ask the assistant: "add the living room temperature to my home", "put the front door at the top".
+  Every change can be undone.
+
 ## 0.3.0
 - Remote access: your home at https://<id>.lamehome.app from anywhere, without port forwarding (Cloudflare Tunnel,
   set up automatically; Home Assistant's own login protects it). Pilot: needs an invite code in the settings.
