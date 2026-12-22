@@ -1,6 +1,6 @@
 # Lame Home add-on: the hapilot backend + ha-mcp, running inside the customer's Home Assistant.
 name: Lame Home
-version: "0.6.1"
+version: "0.6.2"
 slug: lamehome
 description: Your home looks after itself. Checks, updates, an assistant and the Lame Home app.
 url: https://github.com/nondondolarsi/hapilot

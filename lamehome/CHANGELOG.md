@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.2
+- Restarting Home Assistant no longer counts as "the device is back": muted devices stay muted, and you don't get the same
+  message again.
+
 ## 0.6.1
 - Unplugged something on purpose? "Mute until it's back" on its message keeps Lame Home quiet about it. Once the device is
   back, it is watched again as usual. Muted devices are listed under Activity.
