@@ -1,6 +1,6 @@
 # Lame Home add-on: the hapilot backend + ha-mcp, running inside the customer's Home Assistant.
 name: Lame Home
-version: "0.5.0"
+version: "0.6.0"
 slug: lamehome
 description: Your home looks after itself. Checks, updates, an assistant and the Lame Home app.
 url: https://github.com/nondondolarsi/hapilot
@@ -23,6 +23,12 @@ map:
   # Handover copy of the database on stop (/share/lamehome), for a reinstall or a new slug.
   - share:rw
 # No ports to the outside: HA reaches it inside the add-on network as local-lamehome:8787.
+# "Open web UI" = the setup page (one restart, connects the integration, QR code). Admins only, checked by us too.
+ingress: true
+ingress_port: 8099
+ingress_entry: setup/
+panel_icon: mdi:home-heart
+panel_admin: true
 # Reports itself to HA's integration (Supervisor discovery): "Lame Home discovered" → Configure.
 discovery:
   - hapilot

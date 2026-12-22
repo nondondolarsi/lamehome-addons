@@ -4,10 +4,14 @@ Checks your home every few minutes, installs updates safely (backup first), lear
 assistant that can set things up for you: in the Lame Home app or the sidebar.
 
 ## Setup
-1. Start the add-on. It adds its integration to Home Assistant; restart Home Assistant once.
-2. Settings → Devices & services → **Lame Home discovered** → Configure.
-3. Connect your home to your account (below); the assistant is then included. Or enter your own OpenRouter API key
-   in the Configuration tab. Without either, checks, updates and notifications still work.
+1. Start the add-on, then **Open web UI** (Home Assistant administrators only).
+2. **Restart Home Assistant** there. It takes a minute or two; the page continues by itself and connects Lame Home.
+3. **Show QR code**, scan it with your phone, sign in with your email and tap "Connect this home". The assistant is then
+   included. You can skip this and do it later, or enter your own OpenRouter API key in the Configuration tab.
+   Without either, checks, updates and notifications still work.
+
+Lame Home is in the sidebar from then on. If the setup can't connect it: Settings → Devices & services →
+**Lame Home discovered** → Configure.
 
 ## Your data
 Everything stays in this add-on on your Home Assistant (part of your backups). The assistant sends what it

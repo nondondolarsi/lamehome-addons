@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0
+- Setup page: start the add-on and "Open web UI". It restarts Home Assistant once (after your OK), connects Lame Home by
+  itself and shows the QR code for your phone.
+- A device that can't be reached is one message now, not one for each of its values.
+- The temperature on Home comes from thermostats and real thermometers only, no longer from motion or door sensors.
+
 ## 0.5.0
 - Connect your home with a QR code: Lame Home → Activity → "Phone and remote access". Scan, sign in with your email,
   done. No invite code needed; your home gets its own address only once you connected it.
