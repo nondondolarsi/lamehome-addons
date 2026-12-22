@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.1
+- Ready for the Lame Home app for iPhone (in testing).
+- Activity says so when the add-on can't be reached.
+
 ## 0.6.2
 - Restarting Home Assistant no longer counts as "the device is back": muted devices stay muted, and you don't get the same
   message again.
