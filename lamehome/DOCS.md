@@ -6,15 +6,20 @@ assistant that can set things up for you: in the Lame Home app or the sidebar.
 ## Setup
 1. Start the add-on. It adds its integration to Home Assistant; restart Home Assistant once.
 2. Settings → Devices & services → **Lame Home discovered** → Configure.
-3. Until the Lame Home cloud exists, the assistant needs an OpenRouter API key (Configuration tab).
-   Without it, checks, updates and notifications still work.
+3. Connect your home to your account (below); the assistant is then included. Or enter your own OpenRouter API key
+   in the Configuration tab. Without either, checks, updates and notifications still work.
 
 ## Your data
 Everything stays in this add-on on your Home Assistant (part of your backups). The assistant sends what it
 needs for an answer to the language model you configured.
 
-## Remote access (pilot)
-Enter your invite code under Configuration. Lame Home then creates your address (`https://<id>.lamehome.app`, shown
-in the add-on log) and keeps it connected. Sign in there with your normal Home Assistant account. Turn
-"Remote access" off to stop it. If Home Assistant allows login without a password from trusted networks, remote
-access stays off for safety.
+## Phone and remote access
+Open Lame Home in the sidebar → Activity → **Phone and remote access** → **Show QR code** (Home Assistant
+administrators only). Scan it with your phone, sign in with your email and tap "Connect this home". Your home gets its own
+address (`https://<id>.lamehome.app`), protected by your Home Assistant login, and the assistant is included.
+
+- The QR code works once, for ten minutes, and only connects the home to an account. It doesn't open your home.
+- Disconnect there or at https://app.lamehome.app. The address stops working at once.
+- "Remote access" in the Configuration tab turns the connection off altogether.
+- If Home Assistant allows login without a password from trusted networks, remote access stays off for safety.
+- During the pilot, accounts are open to invited email addresses. An invite code under Configuration still works.

@@ -1,7 +1,7 @@
 configuration:
   openrouter_api_key:
     name: OpenRouter API key
-    description: Until the Lame Home cloud exists, the assistant uses this key. Without it, checks and updates still run.
+    description: Optional. Without it, the assistant is included once your home is connected to your Lame Home account.
   llm_model:
     name: Model
     description: OpenRouter model id for the assistant.
@@ -13,7 +13,7 @@ configuration:
     description: Reach your home from anywhere at https://<your id>.lamehome.app, without port forwarding. Runs through Cloudflare, HA's own login protects it. Also tells your phone when your home goes offline.
   invite_code:
     name: Invite code
-    description: Lame Home is in a closed pilot; remote access needs an invite code.
+    description: Optional, for pilot homes. Without it, connect your home with the QR code in the app (Activity, Phone and remote access).
   cloud_url:
     name: Cloud address (advanced)
     description: Leave empty.

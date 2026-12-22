@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0
+- Connect your home with a QR code: Lame Home → Activity → "Phone and remote access". Scan, sign in with your email,
+  done. No invite code needed; your home gets its own address only once you connected it.
+- Homes with an invite code keep working as before, and can be connected to an account too (same address).
+- Disconnect at any time, here or at https://app.lamehome.app.
+
 ## 0.4.1
 - Smaller download, and no registry login needed any more.
 
