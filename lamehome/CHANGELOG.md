@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.1
+- Smaller download, and no registry login needed any more.
+
 ## 0.4.0
 - Your own home screen: below the overview, put what you want to see (rooms, single devices, temperatures,
   doors, heating with − / +, scenes, people, graphs). Tap "Edit" to drag, resize, remove and add.

@@ -1,0 +1,9 @@
+Lame Home. Copyright (c) 2026 the author of Lame Home. All rights reserved.
+
+You may install and run Lame Home, unmodified, to operate your own home. You may not copy, publish, sell, rent or
+redistribute it, offer it as a service, or modify, decompile or reverse engineer it, except where the law allows
+this regardless of the licence.
+
+Lame Home includes open-source software under its own licences. Those licences apply to that software unchanged
+and are listed in THIRD_PARTY_LICENSES.txt inside the image (/app/hapilot). ha-mcp (MIT) and cloudflared
+(Apache-2.0) run as separate programs.
