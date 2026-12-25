@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.2
+- Setting up on the phone itself: the button to go on comes before the QR code.
+- The "Lame Home" link on this page leads to the step-by-step setup.
+
 ## 0.7.1
 - Ready for the Lame Home app for iPhone (in testing).
 - Activity says so when the add-on can't be reached.
